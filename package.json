@@ -1,0 +1,23 @@
+{
+  "name": "aula-async-tarso-fds",
+  "version": "1.0.0",
+  "description": "Exemplo de Express com Async/Await e RegExp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Sem testes configurados\""
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "async-await",
+    "regex"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
